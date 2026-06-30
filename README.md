@@ -2,6 +2,8 @@
 
 **Buyer/seller commerce escrow with GenLayer consensus dispute resolution.**
 
+[![GenLayer](https://img.shields.io/badge/GenLayer-Bradbury-ff4d6d)](https://genlayer.com) [![chainId](https://img.shields.io/badge/chainId-4221-4dd0e1)](https://docs.genlayer.com) [![contract](https://img.shields.io/badge/contract-Python%20GenVM-8a63d2)](https://docs.genlayer.com) [![tests](https://img.shields.io/badge/tests-6%2F6%20passing-3fb950)](tests) [![frontend](https://img.shields.io/badge/frontend-React%20%2B%20Vite%20%2B%20genlayer--js-22a6f2)](app) [![live](https://img.shields.io/badge/live-orderescrow.pages.dev-f59e0b)](https://orderescrow.pages.dev) [![License](https://img.shields.io/badge/license-MIT-2dd4bf)](LICENSE)
+
 A buyer funds escrow for an order against a seller and agreed terms. If all goes well the buyer
 `confirm`s and funds release to the seller — no AI needed. If not, the buyer opens a `dispute`; both
 sides submit evidence, and `resolve` has every validator independently weigh the terms + evidence and
