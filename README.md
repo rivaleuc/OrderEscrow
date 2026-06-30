@@ -11,6 +11,7 @@ equivalence), then escrow pays out via `emit_transfer`.
 The verb is **"two-sided commerce dispute → release / refund / split"** — distinct from one-sided
 deliverable proof or open-ended negotiation.
 
+- **Live demo:** https://orderescrow.pages.dev
 - **Contract (Bradbury, chain 4221):** `0xD48c8F3825C8e87b389b716D9A860d7ABAA8d8B8`
 - **Deployed from:** `rivale` (`0xc388…51A44`)
 - **Explorer:** https://explorer-bradbury.genlayer.com/contract/0xD48c8F3825C8e87b389b716D9A860d7ABAA8d8B8
